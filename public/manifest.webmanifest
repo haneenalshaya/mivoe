@@ -1,0 +1,17 @@
+{
+  "name": "Mivoe — Press-On Nails",
+  "short_name": "Mivoe",
+  "description": "Salon-worthy press-on nails for every moment.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f6f1",
+  "theme_color": "#ebcdd3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
